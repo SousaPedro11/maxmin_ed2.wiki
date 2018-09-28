@@ -36,6 +36,9 @@
 
 + [Oracle Java 8](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html)
 
-+ [Git](https://git-scm.com/downloads)
-
 ## GUIAS E DOCUMENTAÇÃO
++ [Java SE 8 - Documentation](https://docs.oracle.com/javase/8/javase-books.htm)
+
++ [Eclipse Phothon - Help](http://help.eclipse.org/photon/index.jsp)
+
++ [TestNG - Documentation](http://testng.org/doc/documentation-main.html)
