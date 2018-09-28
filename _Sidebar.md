@@ -4,5 +4,4 @@
     + [Baixando o Repositório](https://github.com/SousaPedro11/maxmin_ed2/wiki/Baixando-o-Reposit%C3%B3rio)
 + Projetos
     + [MaxMin](https://github.com/SousaPedro11/maxmin_ed2/wiki/MaxMin)
-
     + [Algoritmo Guloso](https://github.com/SousaPedro11/maxmin_ed2/wiki/Algoritmo-Guloso)
