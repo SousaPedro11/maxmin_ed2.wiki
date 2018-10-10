@@ -1,9 +1,9 @@
-#Algoritmo
+# Algoritmo
 ## MaxMin1
 
 ## MaxMin2
 
-##MaxMin3
+## MaxMin3
 
 # Testes
 ## Teste 1
