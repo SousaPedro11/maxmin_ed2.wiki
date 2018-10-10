@@ -1,21 +1,28 @@
-# MaxMin1
-## Testes
-+ Teste 1
+#Algoritmo
+## MaxMin1
 
-  <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/test1.PNG" width="640">
+## MaxMin2
+
+##MaxMin3
+
+# Testes
+## Teste 1
+
+   <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/test1.PNG" width="640">
   
-+ Teste 2
+## Teste 2
 
-  <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/test2.PNG" width="640">
+   <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/test2.PNG" width="640">
   
-+ Teste 3
+## Teste 3
 
-  <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/test3.PNG" width="640">
+   <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/test3.PNG" width="640">
   
-+ Teste 4
+## Teste 4
 
-  <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/test4.PNG" width="640">
+   <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/test4.PNG" width="640">
   
-+ Teste 5
+## Teste 5
 
-  <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/test5.PNG" width="640">
+   <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/test5.PNG" width="640">
+   
