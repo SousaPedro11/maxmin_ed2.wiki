@@ -6,11 +6,11 @@
 ## MaxMin3
 
 ## Complexidade
-   <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/melhorCaso.gif" width="640">
+   <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/melhor.png" width="640">
    
-   <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/medioCaso.gif" width="640">
+   <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/medio.png" width="640">
    
-   <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/piorCaso.gif" width="640">
+   <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/pior.png" width="640">
    
 # Testes
 ## Teste 1
