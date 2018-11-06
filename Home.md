@@ -5,8 +5,8 @@ DISCIPLINA: ESTRUTURA DE DADOS II
 PROFESSOR: LIDIO CAMPOS  
 ESTUDANTE: PEDRO PAULO LISBOA DE SOUSA
 
-## FINALIDADE
-+ Solucionar a lista referente passada em sala.
+### FINALIDADE DO PROJETO
++ Solucionar a lista passada em sala.
 
 	[Lista 01](https://github.com/SousaPedro11/maxmin_ed2/wiki/Lista)
 
