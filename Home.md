@@ -1,6 +1,6 @@
 # Solução da Lista
 1. O que significa dizer que uma função g(n) é **O(f(n))**?
-2. O que significa dizer que um algoritmo executa um tempo de execução proporcional a n?
+2. O que significa dizer que um algoritmo executa um tempo de execução proporcional a **n**?
 3. Explique a diferença entre **O(1)** e **O(2)**?
 4. Qual os valores de c e n que satisfazem a definição 2n 2 −3n ∈ O(n 2 ) idem Ω(n 2 )
 c=1/2 e n=7 para O(n 2 ) e c=1/14 e n=7 Ω(n 2 )
