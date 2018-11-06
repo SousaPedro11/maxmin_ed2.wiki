@@ -6,18 +6,21 @@ PROFESSOR: LIDIO CAMPOS
 ESTUDANTE: PEDRO PAULO LISBOA DE SOUSA
 
 ## FINALIDADE
-1. Solucionar a lista referente passada em sala.
++ Solucionar a lista referente passada em sala.
 
-### LISTA
-+ [Lista 01](https://github.com/SousaPedro11/maxmin_ed2/wiki/Lista)
+	[Lista 01](https://github.com/SousaPedro11/maxmin_ed2/wiki/Lista)
 
-## WIKI
-### AMBIENTE
-+ [Instalação dos Recursos e Configuração do Ambiente](https://github.com/SousaPedro11/maxmin_ed2/wiki/Instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-do-ambiente)
+### CONFIGURAÇÃO DO AMBIENTE
++ As questões 7 e 8 da lista são para implemetar alguns algoritmos. E para tal é necessário preparar o ambiente de desenvolvimento:
 
-+ [Baixando o Repositório](https://github.com/SousaPedro11/maxmin_ed2/wiki/Baixando-o-Reposit%C3%B3rio)
+	+ [Instalação dos Recursos e Configuração do Ambiente](https://github.com/SousaPedro11/maxmin_ed2/wiki/Instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-do-ambiente)
 
-### PROJETO
+	+ [Baixando o Repositório](https://github.com/SousaPedro11/maxmin_ed2/wiki/Baixando-o-Reposit%C3%B3rio)
+
+### EXPLICAÇÃO DOS ALGORITMOS
 + [MaxMin](https://github.com/SousaPedro11/maxmin_ed2/wiki/MaxMin)
 
 + [Algoritmo Guloso](https://github.com/SousaPedro11/maxmin_ed2/wiki/Algoritmo-Guloso)
+
+### IMPLEMENTAÇÃO
++ [Projeto em Java](https://github.com/SousaPedro11/maxmin_ed2)
