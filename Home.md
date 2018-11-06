@@ -9,7 +9,7 @@ ESTUDANTE: PEDRO PAULO LISBOA DE SOUSA
 1. Solucionar a lista referente passada em sala.
 
 ### LISTA
-+ [Lista 01]()
++ [Lista 01](https://github.com/SousaPedro11/maxmin_ed2/wiki/Lista)
 
 ## WIKI
 ### AMBIENTE
