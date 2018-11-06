@@ -6,7 +6,7 @@
 
 3. Explique a diferença entre **O(1)** e **O(2)**?
 
-4. Qual os valores de c e n que satisfazem a definição 2n<sup>2</sup>−3n ∈ **O(n^2^)**
+4. Qual os valores de c e n que satisfazem a definição 2n<sup>2</sup>−3n ∈ **O(n<sup>2</sup>)**
 idem **Ω(n<sup>2</sup>) c=1/2 e n=7 para **O(n<sup>2</sup>)** e c=1/14 e n=7 para **Ω(n<sup>2</sup>)**
 
 5. Quais os valores de **c1** , **c2** e **n** que satisfazem a definição 2n<sup>2</sup>−3n
