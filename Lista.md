@@ -1,16 +1,11 @@
 # Solução da Lista
 
-1. O que significa dizer que uma função g(n) é **O(f(n))**?  
+1. O que significa dizer que uma função g(n) é **O(f(n))**?
+
 	Some Markdown text with <span style="color:blue">some *blue* text</span>.
 
 2. O que significa dizer que um algoritmo executa um tempo de execução proporcional a **n**?  
 
-```diff
-- vermelho
-+ green
-! orange
-# gray
-```
 
 3. Explique a diferença entre **O(1)** e **O(2)**?
 
