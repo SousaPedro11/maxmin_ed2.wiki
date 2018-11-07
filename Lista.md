@@ -17,10 +17,14 @@
    Logo, podemos inferir que: **O(2)** corresponde a uma complexidade linear (**O(n)**) com **n=2**.
 
 4. Qual os valores de c e n que satisfazem a definição 2n<sup>2</sup>−3n ∈ **O(n<sup>2</sup>)**
-idem **Ω(n<sup>2</sup>)** c=1/2 e n=7 para **O(n<sup>2</sup>)** e c=1/14 e n=7 para **Ω(n<sup>2</sup>)**
+idem **Ω(n<sup>2</sup>)**
+
+   c=1/2 e n=7 para **O(n<sup>2</sup>)** e c=1/14 e n=7 para **Ω(n<sup>2</sup>)**
 
 5. Quais os valores de **c1** , **c2** e **n** que satisfazem a definição 2n<sup>2</sup>−3n
-∈ **Θ(n<sup>2</sup>)** c1=1/14 , c2=1/2 e n=7
+∈ **Θ(n<sup>2</sup>)**
+   
+   c1=1/14 , c2=1/2 e n=7
 
 6. Qual algoritmo você prefere: um algoritmo que requer **n<sup>5</sup>** passos ou um que
 requer **2<sup>n</sup>** passos? Faça uma análise, considerando que a distinção entre algoritmos
