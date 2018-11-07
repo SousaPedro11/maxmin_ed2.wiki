@@ -6,6 +6,10 @@ Some Markdown text with <span style="color: red;"> some *blue* text </span>.
 Some Markdown text with <span style="color: rgb(0, 0, 0);"> some *blue* text </span>.
 Some Markdown text with <font color="#000000"> some *blue* text </font>.
 color: #ccc; Some Markdown text with <font color="red"> some *blue* text </font>.
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
+```
 
 2. O que significa dizer que um algoritmo executa um tempo de execução proporcional a **n**?  
 
