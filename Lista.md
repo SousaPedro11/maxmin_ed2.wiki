@@ -26,6 +26,8 @@ idem **Ω(n<sup>2</sup>)** c=1/2 e n=7 para **O(n<sup>2</sup>)** e c=1/14 e n=7 
 requer **2<sup>n</sup>** passos? Faça uma análise, considerando que a distinção entre algoritmos
 polinomiais eficientes e algoritmos exponenciais ineficientes possuem algumas exceções.
 
+   Depende do valor de **n**, para **2<n<23** temos: **n<sup>5</sup>>2<sup>n</sup>**
+
 7. Implementar os três algoritmos apresentados em sala maxmin1, maxmin2 e maxmin3 vistos em sala de aula
 para obter o máximo e o mínimo de um conjunto contendo n elementos. Execute os mesmos para valores
 suficientemente grandes de n. Meça o tempo de execução para cada algoritmo para o melhor, pior e caso
