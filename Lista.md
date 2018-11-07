@@ -2,7 +2,10 @@
 
 1. O que significa dizer que uma função g(n) é **O(f(n))**?
 
-Some Markdown text with <span style="color: rgb(0, 0, 0);">some *blue* text</span>.
+Some Markdown text with <span style="color: red;"> some *blue* text </span>.
+Some Markdown text with <span style="color: rgb(0, 0, 0);"> some *blue* text </span>.
+Some Markdown text with <font color="#000000"> some *blue* text </font>.
+Some Markdown text with <font color="red"> some *blue* text </font>.
 
 2. O que significa dizer que um algoritmo executa um tempo de execução proporcional a **n**?  
 
