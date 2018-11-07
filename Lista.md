@@ -2,16 +2,22 @@
 
 1. O que significa dizer que uma função g(n) é **O(f(n))**?
 
-   Significa que **f(n)** domina assintóticamente **g(n)**.  
-	g(n) <= c.f(n) para todo n>=m com c e m positivos. $$\frac{1}{n}$$
+   Significa que **f(n)** domina assintóticamente **g(n)**. Onde:  
+   g(n) <= c.f(n) para todo n>=m com c e m positivos.
 
-2. O que significa dizer que um algoritmo executa um tempo de execução proporcional a **n**?  
+2. O que significa dizer que um algoritmo executa um tempo de execução proporcional a **n**?
 
+   O algoritmo tem complexidade linear, na qual o tempo de execução é proporcioal a **n**. Se **n** dobra o tempo dobra.
 
 3. Explique a diferença entre **O(1)** e **O(2)**?
 
+   De acordo com a notação **Big O**, **O(1)** é uma complexidadede de tempo constante que executa um número fixo de operações independente da entrada.  
+   A soma das complexidades das instruções de tempo constante do algoritmo é **c.O(1)**, onde **c** é o número de operações.
+   Segundo isso, **O(2)** não poderia significar 2 instruções de tempo constante.  
+   Logo, podemos inferir que: **O(2)** corresponde a uma complexidade linear (**O(n)**) com **n=2**.
+
 4. Qual os valores de c e n que satisfazem a definição 2n<sup>2</sup>−3n ∈ **O(n<sup>2</sup>)**
-idem **Ω(n<sup>2</sup>) c=1/2 e n=7 para **O(n<sup>2</sup>)** e c=1/14 e n=7 para **Ω(n<sup>2</sup>)**
+idem **Ω(n<sup>2</sup>)** c=1/2 e n=7 para **O(n<sup>2</sup>)** e c=1/14 e n=7 para **Ω(n<sup>2</sup>)**
 
 5. Quais os valores de **c1** , **c2** e **n** que satisfazem a definição 2n<sup>2</sup>−3n
 ∈ **Θ(n<sup>2</sup>)** c1=1/14 , c2=1/2 e n=7
