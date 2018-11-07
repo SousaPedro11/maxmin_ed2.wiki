@@ -2,7 +2,7 @@
 
 1. O que significa dizer que uma função g(n) é **O(f(n))**?
 
->>Significa que **f(n)** domina assintóticamente **g(n)**.  
+   Significa que **f(n)** domina assintóticamente **g(n)**.  
 	g(n) <= c.f(n) para todo n>=m com c e m positivos.
 
 2. O que significa dizer que um algoritmo executa um tempo de execução proporcional a **n**?  
