@@ -5,16 +5,12 @@
 
 2. O que significa dizer que um algoritmo executa um tempo de execução proporcional a **n**?  
 
-<h2>
-
 ```diff
-- red
+- vermelho
 + green
 ! orange
 # gray
 ```
-
-</h2>
 
 3. Explique a diferença entre **O(1)** e **O(2)**?
 
