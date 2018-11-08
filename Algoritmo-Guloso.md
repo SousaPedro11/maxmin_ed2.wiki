@@ -16,6 +16,6 @@ Neste repositório teremos, por hora, somente a implementação utilizando a estaté
 
 Abaixo temos uma imagem que exemplifica o problema:
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Example_The_travelling_salesman_problem_%28TSP%29.gif" width="480">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Example_The_travelling_salesman_problem_%28TSP%29.gif" width="240">
 
 Na figura, temos a representação das cidades pelos vértices e as ligações entre elas representadas pelas arestas, cada uma com um peso(distância).
