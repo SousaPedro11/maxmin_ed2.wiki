@@ -60,26 +60,26 @@ public static int[] maxMin3(final Integer[] vetor, final int n) {
 
 	// inicializa maximo e minimo como o valor do primeiro elemento do vetor
 	int maximo;
-   int minimo;
-   int fimDoAnel;
-   int i = 2;
+	int minimo;
+	int fimDoAnel;
+	int i = 2;
 
-   if ((n % 2) > 0) {// se n for par
-       vetor[n] = vetor[n - 1];
-       fimDoAnel = n;
-   } else {// se nao for par
-       fimDoAnel = n - 1;
-   }
+	if ((n % 2) > 0) {// se n for par
+		vetor[n] = vetor[n - 1];
+		fimDoAnel = n;
+	} else {// se nao for par
+		fimDoAnel = n - 1;
+	}
 
-   if (vetor[0] > vetor[1]) {// se o primeiro elemento for maior que o segundo
-       maximo = vetor[0];
-       minimo = vetor[1];
-   } else {// se o primeiro elemento não for maior que o segundo
-       maximo = vetor[1];
-       minimo = vetor[0];
-   }
+	if (vetor[0] > vetor[1]) {// se o primeiro elemento for maior que o segundo
+		maximo = vetor[0];
+		minimo = vetor[1];
+	} else {// se o primeiro elemento não for maior que o segundo
+		maximo = vetor[1];
+		minimo = vetor[0];
+	}
 
-   // varre o vetor fazendo as comparações
+	// varre o vetor fazendo as comparações
 	while (i < fimDoAnel) {
 		if (vetor[i] > vetor[i + 1]) {// se o elemento do vetor for maior que o proximo elemento
 			if (vetor[i] > maximo) {// se este elemento for o maior
