@@ -120,7 +120,11 @@ public static int[] maxMin3(final Integer[] vetor, final int n) {
 | MaxMin2 |    n-1   |  2(n-1)  | 3n/2 - 3/2 |
 | MaxMin3 | 3n/2 - 2 | 3n/2 - 2 |  3n/2 - 2  |
    
-+ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Ski_trail_rating_symbol-blue_square.svg/600px-Ski_trail_rating_symbol-blue_square.svg.png" width="30"> MaxMin1
++ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Blue_Square.svg/780px-Blue_Square.svg.png" width="20"> - MaxMin1
+
++ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Solid_purple.svg/512px-Solid_purple.svg.png" width="20"> - MaxMin2
+
++ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Green_square.svg/512px-Green_square.svg.png" width="20"> - MaxMin3
 
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/melhor.png" width="640">
    
