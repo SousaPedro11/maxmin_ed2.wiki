@@ -39,5 +39,9 @@ para obter o máximo e o mínimo de um conjunto contendo n elementos. Execute os
 suficientemente grandes de n. Meça o tempo de execução para cada algoritmo para o melhor, pior e caso
 esperado. Comente os resultados obtidos.
 
+   [Classes referentes ao problema MaxMin](https://github.com/SousaPedro11/maxmin_ed2/tree/master/src/maxmin_ed2)
+   
 8. Implementar o algoritmo guloso visto em sala para resolver o problema da malha rodoviária, sugestão, 
 representar a malha por uma matriz nxm.
+
+   [Classes referentes ao TSP](https://github.com/SousaPedro11/maxmin_ed2/tree/master/src/guloso/tsp)
