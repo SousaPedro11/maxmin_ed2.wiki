@@ -129,8 +129,10 @@ public static int[] maxMin3(final Integer[] vetor, final int n) {
 
 ### Melhor Caso
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/melhor.png" width="640">
+   
 ### Caso Médio
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/medio.png" width="640">
+   
 ### Pior Caso
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/pior.png" width="640">
    
