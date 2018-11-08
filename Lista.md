@@ -37,7 +37,7 @@ polinomiais eficientes e algoritmos exponenciais ineficientes possuem algumas ex
    
    Podemos conferir os resultados na tabela abaixo:
    
-   |  n |  n^{5}  |  2^{n}  |
+   |  n |  n<sup>5</sup>  |  2<sup>n</sup>  |
    |:--:|:-------:|:-------:|
    |  1 |    1    |    2    |
    |  2 |    32   |    4    |
