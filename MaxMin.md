@@ -1,4 +1,7 @@
 # Algoritmo
+   Os algoritmos MaxMin são utilizados para verificar uma lista ou vetor (numéricos), identificar e retornar o maior e o menor valor.
+   Estes algoritmos, por apresentarem apenas 1 loop, possuem complexidade linear (de ordem **n**). A variação do tempo entre os 3 algoritmos MaxMin implementados não é grande.
+   
 ## MaxMin1
 
 ## MaxMin2
