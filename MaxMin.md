@@ -121,10 +121,8 @@ public static int[] maxMin3(final Integer[] vetor, final int n) {
 | MaxMin3 | 3n/2 - 2 | 3n/2 - 2 |  3n/2 - 2  |
    
 ```diff
-	+ a
-	- b
-	# c
-	* d
++ this text is highlighted in green
+- this text is highlighted in red
 ```
 
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/melhor.png" width="640">
