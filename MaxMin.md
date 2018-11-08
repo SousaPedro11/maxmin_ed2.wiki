@@ -123,6 +123,8 @@ public static int[] maxMin3(final Integer[] vetor, final int n) {
 ```diff
 + this text is highlighted in green
 - this text is highlighted in red
+# this text is highlighted in red
+* this text is highlighted in red
 ```
 
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/melhor.png" width="640">
