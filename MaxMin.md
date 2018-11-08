@@ -123,16 +123,15 @@ public static int[] maxMin3(final Integer[] vetor, final int n) {
    Podemos analisar graficamente a complexidade dos algoritmos de caordo com o aumento do número de entradas.
    
    + Cor referente aos algoritmos:
-		+ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Blue_Square.svg/780px-Blue_Square.svg.png" width="20"> - MaxMin1
-
-		+ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Solid_purple.svg/512px-Solid_purple.svg.png" width="20"> - MaxMin2
-
+		+ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Blue_Square.svg/780px-Blue_Square.svg.png" width="20"> - MaxMin1  
+		+ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Solid_purple.svg/512px-Solid_purple.svg.png" width="20"> - MaxMin2  
 		+ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Green_square.svg/512px-Green_square.svg.png" width="20"> - MaxMin3
 
+### Melhor Caso
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/melhor.png" width="640">
-   
+### Caso Médio
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/medio.png" width="640">
-   
+### Pior Caso
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/pior.png" width="640">
    
 # Teste
