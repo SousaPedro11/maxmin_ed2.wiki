@@ -30,7 +30,8 @@ idem **Ω(n<sup>2</sup>)**
 requer **2<sup>n</sup>** passos? Faça uma análise, considerando que a distinção entre algoritmos
 polinomiais eficientes e algoritmos exponenciais ineficientes possuem algumas exceções.
 
-   Depende do valor de **n**, para **2<=n<=22** temos: **n<sup>5</sup>>2<sup>n</sup>**
+   Depende do valor de **n**, para **2<=n<=22** temos: **n<sup>5</sup>>2<sup>n</sup>**. Logo nesse intervalo **2<sup>n</sup>** é melhor, mas fora desse intervalo **n<sup>5</sup>** é melhor.  
+   Podemos visualizar isso no gráfico abaixo:
    
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/q5.gif" width="640">
    

@@ -16,30 +16,28 @@
 \item Explique a diferença entre $\mathbfit{O(1)}$ e $\mathbfit{O(2)}$?
 
 	\solv{De acordo com a notação $\mathbfit{Big O}$, $\mathbfit{O(1)}$ é uma complexidadede de tempo constante que executa um número fixo de operações independente da entrada.
-	
 	A soma das complexidades das instruções de tempo constante do algoritmo é $\mathbfit{c.O(1)}$, onde $\mathbfit{c}$ é o número de operações. Segundo isso, $\mathbfit{O(2)}$ não poderia significar 2 instruções de tempo constante.
 	
 	Logo, podemos inferir que: $\mathbfit{O(2)}$ corresponde a uma complexidade linear $\mathbfit{(O(n))}$ com $\mathbfit{n=2}$.}
 
 \item Quais os valores de $\mathbfit{c}$ e $\mathbfit{n}$ que satisfazem a definição $\mathbfit{2n^{2}-3n \in O(n^{2})}$ idem $\mathbfit{\Omega(n^{2})}$
 
-	\solv{$c = \frac{1}{2}$ e $n = 7$ para $O(n^{2})$
-	
-	$c = \frac{1}{14}$ e $n = 7$ para $\Omega(n^{2})$}
+	\solv{$c = \frac{1}{2}$ e $n = 7$ para $O(n^{2})$;	$c = \frac{1}{14}$ e $n = 7$ para $\Omega(n^{2})$}
 
 \item Quais os valores de $c_{1}$ , $c_{2}$ e $n$ que satisfazem a definição $2n^{2} - 3n \in \Theta(n^{2})$
 
 	\solv{$c_{1} = \frac{1}{14}$, $c_{2} = \frac{1}{2}$ e $n = 7$}
 
-\item Qual algoritmo você prefere: um algoritmo que requer $n^{5}$ passos ou um que requer $2^{n}$ passos? Faça uma análise, considerando que a distinção entre algoritmos polinomiais eficientes e algoritmos exponenciais ineficientes possuem algumas exceções.
-
+\item Qual algoritmo você prefere: um algoritmo que requer $\mathbfit{n^{5}}$ passos ou um que requer $\mathbfit{2^{n}}$ passos? Faça uma análise, considerando que a distinção entre algoritmos polinomiais eficientes e algoritmos exponenciais ineficientes possuem algumas exceções.
 	\solv{
 	\begin{flushleft}
-	Depende do valor de $n$, para $2 \leq n \leq 22$ temos: $ n^{5} > 2^{n}$	
+	Depende do valor de $n$, para $2 \leq n \leq 22$ temos: $ n^{5} > 2^{n}$. Logo nesse intervalo $2^{n}$ é melhor, mas fora desse intervalo $n^{5}$ é melhor.
+	Podemos visualizar isso no gráfico abaixo:
+	
 	\begin{figure}[htpb]
 	\centering
 	\includegraphics[width=.6\linewidth]{./figuras/q6.png}
-	\caption{Tempo de execução de $n^{5}$ e $2^{n}$}
+	\caption{Número de operações para $n^{5}$ e $2^{n}$ com $n$ variando de 1 a 25}
 	\end{figure}
 	
 	\newpage
@@ -79,12 +77,18 @@
 	\end{flushleft}
 	}
 	
-\item Implementar os três algoritmos apresentados em sala {\bfit{maxmin1}}, {\bfit{maxmin2}} e {\bfit{maxmin3}} vistos em sala de aula para obter o máximo e o mínimo de um conjunto contendo $n$ elementos. Execute os mesmos para valores suficientemente grandes de $n$. Meça o tempo de execução para cada algoritmo para o {\bfit{melhor}}, {\bfit{pior}} e {\bfit{caso esperado}}. Comente os resultados obtidos.
+\item Implementar os três algoritmos apresentados em sala {\bfit{maxmin1}}, {\bfit{maxmin2}} e {\bfit{maxmin3}} vistos em sala de aula para obter o máximo e o mínimo de um conjunto contendo {\bfit{n}} elementos. Execute os mesmos para valores suficientemente grandes de {\bfit{n}}. Meça o tempo de execução para cada algoritmo para o {\bfit{melhor}}, {\bfit{pior}} e {\bfit{caso esperado}}. Comente os resultados obtidos.
 
-	\solv{Classes referentes ao problema MaxMin}
+	\url{https://github.com/SousaPedro11/maxmin_ed2/wiki/MaxMin}
 
 \item Implementar o {\bfit{algoritmo guloso}} visto em sala para resolver o {\bfit{problema da malha rodoviária}}, sugestão, representar a malha por uma matriz $nxm$.
 
-	\solv{Classes referentes ao TSP}
-
+	\url{https://github.com/SousaPedro11/maxmin_ed2/wiki/Algoritmo-Guloso}
+	
 \end{enumerate}
+\vfill
+\obs{
+
+O projeto em java, completo, encontra-se em: \url{https://github.com/SousaPedro11/maxmin_ed2/}
+
+No repositório há a documentação básica ensinando a baixar e utilizar o projeto.}
