@@ -28,6 +28,12 @@ public static int[] maxMin1(final Integer[] vetor, final int n) {
          return maxMin;
       }
 '''
+
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
 ## MaxMin2
 
 ## MaxMin3
