@@ -110,6 +110,17 @@ public static int[] maxMin3(final Integer[] vetor, final int n) {
 }
 ```
 ## Complexidade
+   Para analizar a complexidade e seus tempos de execução, devemos utilizar o melhor, pior e o caso médio. Em geral medimos pelo pior caso, ja que se o algoritmo se comporta bem no pior caso se comportará bem no melhor caso.
+   
+   No entanto aqui mostraremos as complexidades para todos os casos, conforme a tabela abaixo:
+   
+   |         |  melhor  |   médio  |    pior    |
+   |:-------:|:--------:|:--------:|:----------:|
+   | MaxMin1 |  2(n-1)  |  2(n-1)  |   2(n-1)   |
+   | MaxMin2 |    n-1   |  2(n-1)  | 3n/2 - 3/2 |
+   | MaxMin3 | 3n/2 - 2 | 3n/2 - 2 |  3n/2 - 2  |
+   
+   
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/melhor.png" width="640">
    
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/medio.png" width="640">
