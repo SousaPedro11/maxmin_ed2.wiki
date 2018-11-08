@@ -10,7 +10,9 @@
 ### FINALIDADE DO PROJETO
 + Solucionar a lista passada em sala.
 
-	[Lista 01](https://github.com/SousaPedro11/maxmin_ed2/wiki/Lista)
+	[Lista 01 - versão online](https://github.com/SousaPedro11/maxmin_ed2/wiki/Lista)
+	[Lista 01.pdf](https://github.com/SousaPedro11/maxmin_ed2/wiki/lista01/lista01.pdf)
+	
 
 ### CONFIGURAÇÃO DO AMBIENTE
 + As questões 7 e 8 da lista são para implemetar alguns algoritmos. E para tal é necessário preparar o ambiente de desenvolvimento:
