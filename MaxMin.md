@@ -11,14 +11,14 @@ public static int[] maxMin1(final Integer[] vetor, final int n) {
 	int minimo = vetor[0];
 
 	// varre o vetor fazendo as comparações
-		for (int i = 1; i < n; i++) {
-			if (vetor[i] > maximo) {// se o elemento na posicao i do vetor for maior que a variavel maximo, esta assume o valor do elemento
-				maximo = vetor[i];
-			}
-			if (vetor[i] < minimo) {// se o elemento na posicao i do vetor for menor que a variavel minimo, esta assume o valor do elemento
-				minimo = vetor[i];
-			}
+	for (int i = 1; i < n; i++) {
+		if (vetor[i] > maximo) {// se o elemento na posicao i do vetor for maior que a variavel maximo, esta assume o valor do elemento
+			maximo = vetor[i];
 		}
+		if (vetor[i] < minimo) {// se o elemento na posicao i do vetor for menor que a variavel minimo, esta assume o valor do elemento
+			minimo = vetor[i];
+		}
+	}
 
 	// saida
 		final int maxMin[] = new int[2];
