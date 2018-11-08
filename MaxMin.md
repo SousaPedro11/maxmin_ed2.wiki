@@ -3,8 +3,7 @@
    Estes algoritmos, por apresentarem apenas 1 loop, possuem complexidade linear (de ordem **n**). A variação do tempo entre os 3 algoritmos MaxMin implementados não é grande.
    
 ## MaxMin1
-'''java
-
+```java
 public static int[] maxMin1(final Integer[] vetor, final int n) {
 
    // inicializa max e min como o valor do primeiro elemento do vetor
@@ -27,12 +26,6 @@ public static int[] maxMin1(final Integer[] vetor, final int n) {
          maxMin[1] = minimo;
          return maxMin;
       }
-'''
-
-```ruby
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
 ```
 ## MaxMin2
 
