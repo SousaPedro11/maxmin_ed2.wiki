@@ -1,0 +1,90 @@
+\pagenumbering {arabic}
+
+\section*{Lista01}
+\addcontentsline{toc}{section}{Lista01}
+
+\begin{enumerate}
+\item O que significa dizer que uma função $\mathbfit{g(n)}$ é $\mathbfit{O(f(n))}$?
+
+	\solv{Significa que $\mathbfit{f(n)}$ domina assintóticamente $\mathbfit{g(n)}$. Onde:
+	$\mathbfit{g(n)\ \leq\ c.f(n)}$ para todo $\mathbfit{n\ \geq\ m}$ com $\mathbfit{c}$ e $\mathbfit{m}$ positivos.}
+
+\item O que significa dizer que um algoritmo executa um tempo de execução proporcional a $\mathbfit{n}$?
+
+	\solv{O algoritmo tem complexidade linear, na qual o tempo de execução é proporcioal a $\mathbfit{n}$. Se $\mathbfit{n}$ dobra o tempo dobra.}
+
+\item Explique a diferença entre $\mathbfit{O(1)}$ e $\mathbfit{O(2)}$?
+
+	\solv{De acordo com a notação $\mathbfit{Big O}$, $\mathbfit{O(1)}$ é uma complexidadede de tempo constante que executa um número fixo de operações independente da entrada.
+	
+	A soma das complexidades das instruções de tempo constante do algoritmo é $\mathbfit{c.O(1)}$, onde $\mathbfit{c}$ é o número de operações. Segundo isso, $\mathbfit{O(2)}$ não poderia significar 2 instruções de tempo constante.
+	
+	Logo, podemos inferir que: $\mathbfit{O(2)}$ corresponde a uma complexidade linear $\mathbfit{(O(n))}$ com $\mathbfit{n=2}$.}
+
+\item Quais os valores de $\mathbfit{c}$ e $\mathbfit{n}$ que satisfazem a definição $\mathbfit{2n^{2}-3n \in O(n^{2})}$ idem $\mathbfit{\Omega(n^{2})}$
+
+	\solv{$c = \frac{1}{2}$ e $n = 7$ para $O(n^{2})$
+	
+	$c = \frac{1}{14}$ e $n = 7$ para $\Omega(n^{2})$}
+
+\item Quais os valores de $c_{1}$ , $c_{2}$ e $n$ que satisfazem a definição $2n^{2} - 3n \in \Theta(n^{2})$
+
+	\solv{$c_{1} = \frac{1}{14}$, $c_{2} = \frac{1}{2}$ e $n = 7$}
+
+\item Qual algoritmo você prefere: um algoritmo que requer $n^{5}$ passos ou um que requer $2^{n}$ passos? Faça uma análise, considerando que a distinção entre algoritmos polinomiais eficientes e algoritmos exponenciais ineficientes possuem algumas exceções.
+
+	\solv{
+	\begin{flushleft}
+	Depende do valor de $n$, para $2 \leq n \leq 22$ temos: $ n^{5} > 2^{n}$	
+	\begin{figure}[htpb]
+	\centering
+	\includegraphics[width=.6\linewidth]{./figuras/q6.png}
+	\caption{Tempo de execução de $n^{5}$ e $2^{n}$}
+	\end{figure}
+	
+	\newpage
+	Podemos conferir os resultados na tabela abaixo:
+
+	\begin{table}[htpb]
+	\centering
+	\begin{tabular}[htpb]{|c|c|c|}
+	\hline
+	n  & $n^{5}$ & $2^{n}$ \\ \hline
+	1  & 1                        & 2                        \\ \hline
+	2  & 32                       & 4                        \\ \hline
+	3  & 243                      & 8                        \\ \hline
+	4  & 1024                     & 16                       \\ \hline
+	5  & 3125                     & 32                       \\ \hline
+	6  & 7776                     & 64                       \\ \hline
+	7  & 16807                    & 128                      \\ \hline
+	8  & 32768                    & 256                      \\ \hline
+	9  & 59049                    & 512                      \\ \hline
+	10 & 100000                   & 1024                     \\ \hline
+	11 & 161051                   & 2048                     \\ \hline
+	12 & 248832                   & 4096                     \\ \hline
+	13 & 371293                   & 8192                     \\ \hline
+	14 & 537824                   & 16384                    \\ \hline
+	15 & 759375                   & 32768                    \\ \hline
+	16 & 1048576                  & 65536                    \\ \hline
+	17 & 1419857                  & 131072                   \\ \hline
+	18 & 1889568                  & 262144                   \\ \hline
+	19 & 2476099                  & 524288                   \\ \hline
+	20 & 3200000                  & 1048576                  \\ \hline
+	21 & 4084101                  & 2097152                  \\ \hline
+	22 & 5153632                  & 4194304                  \\ \hline
+	23 & 6436343                  & 8388608                  \\ \hline
+	\end{tabular}
+	\caption{Cálculo do número de operações para $n$ entradas}
+	\end{table}
+	\end{flushleft}
+	}
+	
+\item Implementar os três algoritmos apresentados em sala {\bfit{maxmin1}}, {\bfit{maxmin2}} e {\bfit{maxmin3}} vistos em sala de aula para obter o máximo e o mínimo de um conjunto contendo $n$ elementos. Execute os mesmos para valores suficientemente grandes de $n$. Meça o tempo de execução para cada algoritmo para o {\bfit{melhor}}, {\bfit{pior}} e {\bfit{caso esperado}}. Comente os resultados obtidos.
+
+	\solv{Classes referentes ao problema MaxMin}
+
+\item Implementar o {\bfit{algoritmo guloso}} visto em sala para resolver o {\bfit{problema da malha rodoviária}}, sugestão, representar a malha por uma matriz $nxm$.
+
+	\solv{Classes referentes ao TSP}
+
+\end{enumerate}
