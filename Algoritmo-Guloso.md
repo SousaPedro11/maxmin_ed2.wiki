@@ -1,21 +1,42 @@
-**Algortimo guloso** È uma tÈcnica de algoritmos para resolver problemas de otimizaÁ„o, ela escolhe a cada iteraÁ„o, o objeto mais "apetitoso" que vÍ pela frente. E este objeto passa a fazer parte da soluÁ„o que o algoritmo constrÛi.
+**Algortimo guloso** √© uma t√©cnica de algoritmos para resolver problemas de otimiza√ß√£o, ela escolhe a cada itera√ß√£o, o objeto mais "apetitoso" que v√™ pela frente. E este objeto passa a fazer parte da solu√ß√£o que o algoritmo constr√≥i.
 
-Ele toma decisıes com base na iteraÁ„o corrente, sem olhar as consequÍncias futuras. Sua caracterÌstica È jamais voltar atr·s em suas decisıes, cada escolha È definitiva.
-Ele escolhe uma decis„o Ûtima local esperando que leve atÈ uma soluÁ„o Ûtima global. Possui uma implementaÁ„o relativamente f·cil e È muito r·pido, mas n„o tem prova de correÁ„o simples.
+Ele toma decis√µes com base na itera√ß√£o corrente, sem olhar as consequ√™ncias futuras. Sua caracter√≠stica √© jamais voltar atr√°s em suas decis√µes, cada escolha √© definitiva.
+Ele escolhe uma decis√£o √≥tima local esperando que leve at√© uma solu√ß√£o √≥tima global. Possui uma implementa√ß√£o relativamente f√°cil e √© muito r√°pido, mas n√£o tem prova de corre√ß√£o simples.
 
-Uma das consquÍncias disso È que ‡s vezes ele pode ter um resultado distante do Ûtimo global.
+Uma das consqu√™ncias disso √© que √†s vezes ele pode ter um resultado distante do √≥timo global.
 
-O algoritmo guloso geralmente È utilizado em problemas de otimizaÁ„o, como: problema da mochila fracion·ria, problema do troco, caixeiro viajante e etc...
+O algoritmo guloso geralmente √© utilizado em problemas de otimiza√ß√£o, como: problema da mochila fracion√°ria, problema do troco, caixeiro viajante e etc...
 
-Existe um outro tipo de tÈcnica para resolver problemas de otimizaÁ„o, chamada de **programaÁ„o din‚mica**. Diferente da estratÈgia gulosa essa tÈcnica explora todas as alternativas, podendo prever a prÛxima decis„o e assim ele pode se arrepender e voltar nas decisıes. Em consequÍncia disso È um algoritmo muito mais lento que o guloso, mas tem prova de correÁ„o simples.
+Existe um outro tipo de t√©cnica para resolver problemas de otimiza√ß√£o, chamada de **programa√ß√£o din√¢mica**. Diferente da estrat√©gia gulosa essa t√©cnica explora todas as alternativas, podendo prever a pr√≥xima decis√£o e assim ele pode se arrepender e voltar nas decis√µes. Em consequ√™ncia disso √© um algoritmo muito mais lento que o guloso, mas tem prova de corre√ß√£o simples.
 
-Neste repositÛrio teremos, por hora, somente a implementaÁ„o utilizando a estatÈgia gulosa.
+Neste reposit√≥rio teremos, por hora, somente a implementa√ß√£o utilizando a estat√©gia gulosa.
 
 ## Problema do Caixeiro Viajante
-… um problema de otimizaÁ„o que tenta determinar o menor percusso para percorrer uma sÈrie de cidades. Pode-se dizer que È um problema NP-completo que tem Tempo Polinomial n„o DeterminÌstico.
+√â um problema de otimiza√ß√£o que tenta determinar o menor percusso para percorrer uma s√©rie de cidades. Pode-se dizer que √© um problema NP-completo que tem Tempo Polinomial n√£o Determin√≠stico.
 
 Abaixo temos uma imagem que exemplifica o problema:
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Example_The_travelling_salesman_problem_%28TSP%29.gif" width="240">
 
-Na figura, temos a representaÁ„o das cidades pelos vÈrtices e as ligaÁıes entre elas representadas pelas arestas, cada uma com um peso(dist‚ncia).
+Na figura, temos a representa√ß√£o das cidades pelos v√©rtices e as liga√ß√µes entre elas representadas pelas arestas, cada uma com um peso(dist√¢ncia). A solu√ß√£o do problema consiste em achar um circuito que possua a menor dist√¢ncia, come√ßando numa cidade espec√≠fica ou geralmente em uma qualquer, visitando cada cidade s√≥ uma vez e regressando a cidade inicial.
+
+Uma das formas de resolver √© utilizando a estrat√©gia do vizinho mais pr√≥ximo.
+
+### Vizinho mais pr√≥ximo
+Este foi um dos primeiros algoritmos utilizados para solucionar o problema do caixeiro viajante.
+
+O passos s√£o:
+
+1. Escolher um ve≈ïtice inicial como o atual (arbitr√°riamente ou n√£o).
+
+2. Descobrir a aresta de menor dist√¢ncia que seja conectada ao v√©rtice atual e a um n√£o visitado V.
+
+3. Fazer o v√©rtice atual ser V (se desloca para o de menor dist√¢ncia).
+
+4. Marcar V como visitado.
+
+5. Se todos os v√©rtices tiverem sido visitados, encerre o algoritmo. Sen√£o volta para o passo 2.
+
+A sequ√™ncia dos V√©rtices visitados √© a sa√≠da do algoritmo.
+
+Como pode ser observado, esse algoritmo utiliza a estrat√©gia gulosa, podendo gerar rotas mais longas que a ideal. Em geral, se as dist√¢ncias dos √∫timos passos s√£o compar√°veis em comprimento ao dos primeiros passos, o percurso √© razo√°vel, se eles s√£o muito maiores, ent√£o √© prov√°vel que existam rotas menores.
