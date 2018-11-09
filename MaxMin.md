@@ -146,4 +146,4 @@ public static int[] maxMin3(final List<Integer> lista, final int n) {
 ## MaxMinTotal
    Este teste foi gerado utilizando o suite .xml do projeto, no qual os algoritmos são testados 3 vezes para o mesmo vetor. Na imagem abaixo temos a soma dos 3 tempos de execução somados para cada um dos testes.
    
-   <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/MaxMinTesteTotal.PNG" width="640">
+   <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/MaxMinTesteTotal2.PNG" width="640">
