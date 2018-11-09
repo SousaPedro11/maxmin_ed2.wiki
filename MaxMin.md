@@ -126,7 +126,7 @@ public static int[] maxMin3(final List<Integer> lista, final int n) {
 | MaxMin2 |    n-1   |  2(n-1)  | 3n/2 - 3/2 |
 | MaxMin3 | 3n/2 - 2 | 3n/2 - 2 |  3n/2 - 2  |
    
-   Podemos analisar graficamente a complexidade dos algoritmos de caordo com o aumento do número de entradas.
+   Podemos analisar graficamente a complexidade dos algoritmos de acordo com o aumento do número de entradas. Quanto menor o crescimento, melhor.
    
    + Cor referente aos algoritmos:
 		+ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Blue_Square.svg/780px-Blue_Square.svg.png" width="20"> - MaxMin1  
