@@ -85,7 +85,6 @@ public static int[] maxMin3(final Integer[] vetor, final int n) {
 		minimo = v.get(0);
 	}
 
-	final int totalComp = 1;
 	int i = 2;
 	// varre o vetor fazendo as comparações
 	while (i < fimDoAnel) {
