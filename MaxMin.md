@@ -69,11 +69,11 @@ public static int[] maxMin3(final Integer[] vetor, final int n) {
 		return maxMin;
 	}
 
-	if ((n % 2) > 0) {// se n for par
+	if ((n % 2) > 0) {// se n for impar
 		Integer h = v.get(n - 1);
 		v.add(h);
 		fimDoAnel = n;
-	} else {// se nao for par
+	} else {// se for par
 		fimDoAnel = n - 1;
 	}
 
