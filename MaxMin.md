@@ -118,6 +118,15 @@ public static int[] maxMin3(final List<Integer> lista, final int n) {
 ```
 # Implementação em Python
 ```python
+'''
+Universidade Federal do Para
+Instituto de Ciencias Eaxatas e Naturais
+Faculdade de Computacao - Bacharelado em Sistemas de Informacao
+Disciplina: Estruturas de Dados II
+Prof.: Lidio Mauro Lima de Campos
+Estudante: Pedro Paulo Lisboa de Sousa      Matricula: 201711140038
+'''
+
 from random import *
 import time
 
