@@ -1,17 +1,11 @@
+from random import *
+import  time
+
 def result(maximo,minimo):
-	return "Maximo = %s\nMinimo = %s\n" % (maximo, minimo)
+	return "Maximo = %s, Minimo = %s\n" % (maximo, minimo)
 
 def maxmin1(v):
-	maximo = v[0]
-	minimo = v[0]
-	for i in range(1,len(v)):
-		if v[i] > maximo:
-			maximo = v[i]
-		elif v[i] < minimo:
-			minimo = v[i]
-	return "MaxMin1\n" + result(maximo,minimo)
-
-def maxmin2(v):
+	start = time.time()
 	maximo = v[0]
 	minimo = v[0]
 	for i in range(1,len(v)):
@@ -19,27 +13,35 @@ def maxmin2(v):
 			maximo = v[i]
 		if v[i] < minimo:
 			minimo = v[i]
-	return "MaxMin2\n" + result(maximo,minimo)
+	return "MaxMin1\n" + result(maximo,minimo) + ("Tempo de execucao: %s segundos\n" % (time.time() - start))
+
+def maxmin2(v):
+	start = time.time()
+	maximo = v[0]
+	minimo = v[0]
+	for i in range(1,len(v)):
+		if v[i] > maximo:
+			maximo = v[i]
+		elif v[i] < minimo:
+			minimo = v[i]
+	return "MaxMin2\n" + result(maximo,minimo) + ("Tempo de execucao: %s segundos\n" % (time.time() - start))
 
 def maxmin3(v):
+	start = time.time()
 	n = len(v)
-	if n == 0:
-		return []
 	if (n % 2) > 0:
 		v.append(v[n-1])
-		fimDoAnel = n - 1
+		fimDoAnel = n
 	else:
-		fimDoAnel = n - 2
+		fimDoAnel = n - 1
 	if v[0] > v[1]:
 		maximo = v[0]
 		minimo = v[1]
 	else:
 		maximo = v[1]
 		minimo = v[0]
-	total_comp = 1
 	i = 2
-	while i <= fimDoAnel:
-		total_comp += 1
+	while i < fimDoAnel:
 		if v[i] > v[i+1]:
 			if v[i] > maximo:
 				maximo = v[i]
@@ -50,11 +52,33 @@ def maxmin3(v):
 				minimo = v[i]
 			if v[i+1] > maximo:
 				maximo = v[i+1]
-		total_comp += 2
 		i += 2
-	return "MaxMin3\n" + result(maximo,minimo)
+	return "MaxMin3\n" + result(maximo,minimo) + ("Tempo de execucao: %s segundos\n" % (time.time() - start))
 
-vetor = [2, 5, 9, 3, 1, 10]
-print(maxmin1(vetor))
-print(maxmin2(vetor))
-print(maxmin3(vetor))
+vetor = []
+tamanho = 50000
+for x in range(0,tamanho):
+	num = randint(0,99999)
+	vetor.append(num)
+
+medio = vetor
+melhor = sorted(medio)
+pior = sorted(medio, reverse=True)
+
+#Melhor caso
+print("Melhor caso")
+print(maxmin1(melhor))
+print(maxmin2(melhor))
+print(maxmin3(melhor))
+
+#Medio caso
+print("Caso Medio")
+print(maxmin1(medio))
+print(maxmin2(medio))
+print(maxmin3(medio))
+
+#Pior caso
+print("Pior caso")
+print(maxmin1(pior))
+print(maxmin2(pior))
+print(maxmin3(pior))
