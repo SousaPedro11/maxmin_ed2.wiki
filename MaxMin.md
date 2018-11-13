@@ -1,8 +1,8 @@
    Os algoritmos MaxMin são utilizados para verificar uma lista ou vetor (numéricos), identificar e retornar o maior e o menor valor.
    Estes algoritmos, por apresentarem apenas 1 loop, possuem complexidade linear (**O(n)**). A variação do tempo entre os 3 algoritmos MaxMin implementados não é grande, tais variações ocorrem devido o diferente número de instruções de tempo constante **O(1)** presentes em cada um deles.
    
-# 1. Implementação em Java
-### 1.1. MaxMin1
+# Implementação em Java
+## MaxMin1
 ```java
 public static int[] maxMin1(final List<Integer> lista, final int n) {
 
@@ -30,7 +30,7 @@ public static int[] maxMin1(final List<Integer> lista, final int n) {
 
 }
 ```
-## 1.2. MaxMin2
+## MaxMin2
 ```java
 public static int[] maxMin2(final List<Integer> lista, final int n) {
 
@@ -58,7 +58,7 @@ public static int[] maxMin2(final List<Integer> lista, final int n) {
 }
 ```
 
-### 1.3. MaxMin3
+## MaxMin3
 
 ```java
 public static int[] maxMin3(final List<Integer> lista, final int n) {
@@ -116,9 +116,9 @@ public static int[] maxMin3(final List<Integer> lista, final int n) {
 
 }
 ```
-# 2. Implementação em Python
+# Implementação em Python
 
-# 3. Complexidade
+# Complexidade
    Para analizar a complexidade e seus tempos de execução, devemos utilizar o melhor, pior e o caso médio. Em geral medimos pelo pior caso, ja que se o algoritmo se comporta bem no pior caso se comportará bem no melhor caso.
    
    No entanto aqui mostraremos as complexidades para todos os casos, conforme a tabela abaixo:
@@ -136,17 +136,17 @@ public static int[] maxMin3(final List<Integer> lista, final int n) {
 		+ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Solid_purple.svg/512px-Solid_purple.svg.png" width="20"> - MaxMin2  
 		+ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Green_square.svg/512px-Green_square.svg.png" width="20"> - MaxMin3
 
-## 3.1. Melhor Caso
+## Melhor Caso
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/melhor.png" width="640">
    
-## 3.2. Caso Médio
+## Caso Médio
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/medio.png" width="640">
    
-## 3.3. Pior Caso
+## Pior Caso
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/pior.png" width="640">
    
-# 4. Teste
-## 4.1. MaxMinTotal
+# Teste
+## MaxMinTotal
    Este teste foi gerado utilizando o suite .xml do projeto, no qual os algoritmos são testados 3 vezes para o mesmo vetor. Na imagem abaixo temos a soma dos 3 tempos de execução somados para cada um dos testes.
    
    <img src="https://raw.githubusercontent.com/wiki/SousaPedro11/maxmin_ed2/images/MaxMinTesteTotal2.PNG" width="640">
