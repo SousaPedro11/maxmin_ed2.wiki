@@ -22,7 +22,7 @@ Na figura, temos a representação das cidades pelos vértices e as ligações e
 
 Uma das formas de resolver é utilizando a estratégia do vizinho mais próximo.
 
-## Vizinho mais próximo
+## Estratégia do Vizinho mais próximo
 Este foi um dos primeiros algoritmos utilizados para solucionar o problema do caixeiro viajante.
 
 O passos são:
@@ -536,7 +536,7 @@ public class TesteGulosoTroco {
 	private void pagamentoInteiroMaior() {
 
 		this.valorConta = 100;
-		this.valorPago = 105;
+		this.valorPago = 108;
 
 		System.out.println("1 - Teste pagamentoInteiroMaior");
 		System.out.println(GulosoTrocoImpl.calculaTroco(this.valorConta, this.valorPago));
